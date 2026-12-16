@@ -9,6 +9,104 @@
   ],
   "wallpapers": [
     {
+      "slug": "canyon-ascent",
+      "title": "Canyon Ascent",
+      "category": "Lifestyle",
+      "tags": [],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "slug": "dolomites-dusk",
+      "title": "Dolomites Dusk",
+      "category": "Landscape",
+      "tags": [],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "slug": "drift-sphere",
+      "title": "Drift Sphere",
+      "category": "Abstract",
+      "tags": [],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "slug": "dusk-ribbons",
+      "title": "Dusk Ribbons",
+      "category": "Abstract",
+      "tags": [],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "slug": "glass-helix",
+      "title": "Glass Helix",
+      "category": "Abstract",
+      "tags": [],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "slug": "kirkjufell-sunset",
+      "title": "Kirkjufell Sunset",
+      "category": "Landscape",
+      "tags": [],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "slug": "machu-picchu",
+      "title": "Machu Picchu",
+      "category": "Landscape",
+      "tags": [],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "slug": "nordic-fjord",
+      "title": "Nordic Fjord",
+      "category": "Landscape",
+      "tags": [],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "slug": "nordic-refraction",
+      "title": "Nordic Refraction",
+      "category": "Abstract",
+      "tags": [],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "slug": "raw-geometry",
+      "title": "Raw Geometry",
+      "category": "Abstract",
+      "tags": [],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "slug": "ridge-descent",
+      "title": "Ridge Descent",
+      "category": "Lifestyle",
+      "tags": [],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "slug": "sakura-fuji",
+      "title": "Sakura Fuji",
+      "category": "Landscape",
+      "tags": [],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "slug": "snow-line",
+      "title": "Snow Line",
+      "category": "Lifestyle",
+      "tags": [],
+      "addedAt": "2026-12-16"
+    },
+    {
+      "slug": "yosemite-valley",
+      "title": "Yosemite Valley",
+      "category": "Landscape",
+      "tags": [],
+      "addedAt": "2026-12-16"
+    },
+    {
       "slug": "cosmic-currents",
       "title": "Cosmic Currents",
       "category": "OLED",
