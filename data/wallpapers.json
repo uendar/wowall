@@ -5,9 +5,283 @@
     "Entertainment",
     "Landscape",
     "Lifestyle",
-    "OLED"
+    "OLED",
+    "Quotes & Motivation"
   ],
   "wallpapers": [
+    {
+      "slug": "amber-dusk",
+      "title": "Amber Dusk",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "arctic-prism",
+      "title": "Arctic Prism",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "basalt-flow",
+      "title": "Basalt Flow",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "bold-horizon",
+      "title": "Bold Horizon",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "clay-glass-spires",
+      "title": "Clay & Glass Spires",
+      "category": "Abstract",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "clean-start",
+      "title": "Clean Start",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "concrete-oculus",
+      "title": "Concrete Oculus",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "dark-current-quote",
+      "title": "Dark Current Quote",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "deep-purpose",
+      "title": "Deep Purpose",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "desert-clarity",
+      "title": "Desert Clarity",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "elysian-fold",
+      "title": "Elysian Fold",
+      "category": "Abstract",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "first-step",
+      "title": "First Step",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "forged-blade",
+      "title": "Forged Blade",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "geometric-citadel",
+      "title": "Geometric Citadel",
+      "category": "Abstract",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "glass-beam",
+      "title": "Glass Beam",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "granite-edge",
+      "title": "Granite Edge",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "invincible-summer",
+      "title": "Invincible Summer",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "iron-tide",
+      "title": "Iron Tide",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "midnight-pines",
+      "title": "Midnight Pines",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "night-horizon",
+      "title": "Night Horizon",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "obsidian-light",
+      "title": "Obsidian Light",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "pure-craft",
+      "title": "Pure Craft",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "quiet-action",
+      "title": "Quiet Action",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "quiet-form",
+      "title": "Quiet Form",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "sea-stacks",
+      "title": "Sea Stacks",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "self-mastery",
+      "title": "Self Mastery",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "silent-pillar",
+      "title": "Silent Pillar",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "silver-canopy",
+      "title": "Silver Canopy",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "slate-king",
+      "title": "Slate King",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "starlight-peaks",
+      "title": "Starlight Peaks",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "steady-grace",
+      "title": "Steady Grace",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "still-mist",
+      "title": "Still Mist",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "stoic-dawn",
+      "title": "Stoic Dawn",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "stone-ascent",
+      "title": "Stone Ascent",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "storm-captain",
+      "title": "Storm Captain",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "timber-pier",
+      "title": "Timber Pier",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "verdant-lattice",
+      "title": "Verdant Lattice",
+      "category": "Abstract",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "winding-pass",
+      "title": "Winding Pass",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
+    {
+      "slug": "winter-ridge",
+      "title": "Winter Ridge",
+      "category": "Quotes & Motivation",
+      "tags": [],
+      "addedAt": "2026-12-17"
+    },
     {
       "slug": "canyon-ascent",
       "title": "Canyon Ascent",
